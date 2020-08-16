@@ -1,0 +1,23 @@
+## TrafficMonitor Wiki 导航
+
+#### [首页](Home)
+* [主窗口](主窗口)
+* [任务栏窗口](任务栏窗口)
+* [右键菜单](右键菜单)
+* [选项设置](选项设置)
+* [选择监控的网络连接](选择监控的网络连接)
+* [更换皮肤功能](更换皮肤功能)
+* [通知区图标](通知区图标)
+* [历史流量统计](历史流量统计)
+* [配置和数据文件](配置和数据文件)
+
+#### [更新日志](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log.md)
+
+#### [Update Log](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log_en-us.md)
+
+#### [常见问题](https://github.com/zhongyang219/TrafficMonitor/blob/master/Help.md)
+
+#### [Frequently Asked Questions](https://github.com/zhongyang219/TrafficMonitor/blob/master/Help_en-us.md)
+
+#### [已知问题](已知问题)
+
