@@ -15,13 +15,9 @@
 * [历史流量统计](历史流量统计)
 * [配置和数据文件](配置和数据文件)
 
-#### [更新日志](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log.md)
+#### [更新日志](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log.md) - [Update Log](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log_en-us.md)
 
-#### [Update Log](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log_en-us.md)
-
-#### [常见问题](https://github.com/zhongyang219/TrafficMonitor/blob/master/Help.md)
-
-#### [Frequently Asked Questions](https://github.com/zhongyang219/TrafficMonitor/blob/master/Help_en-us.md)
+#### [常见问题](https://github.com/zhongyang219/TrafficMonitor/blob/master/Help.md) - [Frequently Asked Questions](https://github.com/zhongyang219/TrafficMonitor/blob/master/Help_en-us.md)
 
 #### [已知问题](已知问题)
 
