@@ -14,6 +14,7 @@
 * [通知区图标](通知区图标)
 * [历史流量统计](历史流量统计)
 * [配置和数据文件](配置和数据文件)
+* [插件开发指南](插件开发指南)
 
 #### [更新日志](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log.md) - [Update Log](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log_en-us.md)
 
