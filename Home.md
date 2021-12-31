@@ -1,3 +1,5 @@
+**简体中文 | [English](Home_en)**
+
 Welcome to the TrafficMonitor wiki!
 
 TrafficMonitor是一款用于Windows下的桌面网速监控悬浮窗软件。
