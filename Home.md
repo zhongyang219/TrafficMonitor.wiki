@@ -12,7 +12,7 @@ TrafficMonitor的主要功能是显示电脑当前的网速以及CPU和内存使
 
 以下是文档目录：
 
-[主窗口](主窗口)
+[主窗口](主窗口) | [Main Window](Main-Window)
 
 [任务栏窗口](任务栏窗口)
 
@@ -32,5 +32,5 @@ TrafficMonitor的主要功能是显示电脑当前的网速以及CPU和内存使
 
 [配置和数据文件](配置和数据文件)
 
-[插件开发指南](插件开发指南)
+[插件开发指南](插件开发指南) | [Plugin Development Guide](Plugin-Development-Guide)
 

@@ -1,7 +1,7 @@
 ## TrafficMonitor Wiki 导航
 
 #### [首页](Home)
-* [主窗口](主窗口) | [Main Window](Main Window)
+* [主窗口](主窗口) | [Main Window](Main-Window)
 * [任务栏窗口](任务栏窗口)
 * [右键菜单](右键菜单)
 * [选项设置](选项设置)
@@ -14,7 +14,7 @@
 * [通知区图标](通知区图标)
 * [历史流量统计](历史流量统计)
 * [配置和数据文件](配置和数据文件)
-* [插件开发指南](插件开发指南) | [Plugin Development Guide](Plugin Development Guide)
+* [插件开发指南](插件开发指南) | [Plugin Development Guide](Plugin-Development-Guide)
 
 #### [更新日志](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log.md) - [Update Log](https://github.com/zhongyang219/TrafficMonitor/blob/master/UpdateLog/update_log_en-us.md)
 
