@@ -8,7 +8,7 @@ Here, you can learn about the functions and detailed usage of TrafficMonitor.
 
 The main function of TrafficMonitor is to display the current network speed, CPU and memory usage of the computer. The main interface includes a main window (desktop suspension window) and a taskbar window.
 
-<img src="../images/main_window.gif" style="zoom:80%;" />
+<img src="./images/main_window.gif" style="zoom:80%;" />
 
 The following is the document directory:
 
