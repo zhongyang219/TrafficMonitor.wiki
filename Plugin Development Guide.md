@@ -10,6 +10,8 @@ For the plug-in you write to work, you must follow the specifications described 
 
 To develop a plug-in for TrafficMonitor, you must understand how to write a C++ program first, because the plug-in of TrafficMonitor provides the C++ interface.
 
+Although TrafficMonitor is developed using MFC, this does not mean that TrafficMonitor plug-ins must also use MFC. The interface of the TrafficMonitor plug-in does not contain any UI library classes. Therefore, in theory, you can use any C++-based UI library to develop plug-ins for TrafficMonitor.
+
 # Development steps
 
 * After everything is ready, you need to create a **dynamic library** project first. Then add the C++ header file [`PluginInterface.h`](https://github.com/zhongyang219/TrafficMonitor/blob/master/include/PluginInterface.h) in your project. This file is very important, it contains the definition of all the interface classes of the plug-in system.
@@ -22,7 +24,7 @@ To develop a plug-in for TrafficMonitor, you must understand how to write a C++ 
 
   The return value of the function is a pointer to the ITMPlugin interface, and the parameter list is empty.
 
-  Note that the implementation of this function returns a pointer to an existing object. In other words, there is no need to create a new object, and the framework is not responsible for releasing this object.
+  Note that the implementation of this function returns a pointer to an existing instance. In other words, there is no need to create a new instance, and the framework is not responsible for releasing this instance.
 
   The sample code is as follows:
 
@@ -204,7 +206,7 @@ Information index, used to distinguish the information passed to the plug-in. It
 
 The passed data which represented by a string.
 
-## IPluginItem接口
+## IPluginItem interface
 
 This interface is the plug-in display item interface. You need to write the corresponding class for each display item provided by your plug-in and implement this interface.
 
