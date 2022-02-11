@@ -325,6 +325,20 @@ This function is used to get the width of the display area. Override this functi
 * The returned value is the width when the DPI is 96 (100%). The main program will automatically scale up according to the current system DPI setting, so you don't need to return different values for different DPI settings.
 * The return value here represents the minimum width required for the self-drawn area, and the value of the parameter *w* in the DrawItem function may be greater than this value.
 
+### GetItemWidthEx
+
+**Function prototype**
+
+```c++
+virtual int GetItemWidthEx(void* hDC) const;
+```
+
+**Description**
+
+Basically the same as GetItemWidth. This function is added while keeping the GetItemWidth function for compatibility with older versions of the plugin. Compared with the GetItemWidth function, this function adds the parameter *hDC*, which is the context handle of the drawing. It can be used to calculate the width of the display area.
+
+When the main program needs to get the width of the displayed item, it will call this function first. If the return value is 0, call the GetItemWidth function.
+
 ### DrawItem
 
 **Function prototype**
@@ -348,6 +362,53 @@ The rectangular area of the drawing.
 *dark_mode*
 
 Whether is dark mode.
+
+### OnMouseEvent
+
+**Function prototype**
+
+```c++
+virtual int OnMouseEvent(MouseEventType type, int x, int y, void* hWnd, int flag);
+```
+
+**Description**
+
+Called by the main program when there is a mouse event in the plug-in display area.
+
+*type*
+
+An enumeration item of type MouseEventType, indicating the type of mouse event.
+
+#### MouseEventType
+
+| Enumeration item | Description                      |
+| ---------------- | -------------------------------- |
+| MT_LCLICKED      | left mouse button clicked        |
+| MT_RCLICKED      | right mouse button clicked       |
+| MT_DBCLICKED     | left mouse button double clicked |
+
+*x, y*
+
+The coordinates of the mouse pointer. This coordinate is based on the top left corner of the taskbar window or main window.
+
+*hWnd*
+
+The handle of the window (main window or taskbar window) that generated this mouse event.
+
+*flag*
+
+A combination of several MouseEventFlag enum constants.
+
+#### MouseEventFlag
+
+| Enumeration item | Description                                         |
+| ---------------- | --------------------------------------------------- |
+| MF_TASKBAR_WND   | Whether it is the mouse event of the taskbar window |
+
+*return value*
+
+If it returns 1, the main program considers that the plug-in has already responded to this mouse event, and the main program will not make additional responses to this mouse event.
+For example, when the type is MT_RCLICKED, if the program returns 0, the context menu provided by the main program will pop up; and when it returns 1, the main program will not do any processing.
 
 ## Sample code
 
