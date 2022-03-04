@@ -90,6 +90,10 @@ A plug-in dll can provide multiple objects that implement the IPluginItem interf
 
 When the value of index is greater than or equal to 0 and less than the number of objects of the IPluginItem interface, the pointer of the IPluginItem interface of the object is returned. In other cases, a null pointer should be returned.
 
+**Note**
+
+When implementing this function, be sure to judge the value of index. DO NOT directly return the address of the object without judging the value of index.
+
 ### DataRequired
 
 **Function prototype**
