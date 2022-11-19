@@ -26,4 +26,5 @@ The following is the document directory:
 * [通知区图标](通知区图标)
 * [历史流量统计](历史流量统计)
 * [配置和数据文件](配置和数据文件)
-* [Plugin Development Guide](Plugin-Development-Guide)
+* [插件功能](插件功能)
+  * [Plugin Development Guide](Plugin-Development-Guide)
