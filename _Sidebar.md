@@ -1,8 +1,8 @@
 ## TrafficMonitor Wiki 导航
 
-#### [首页](Home)
+#### [首页](Home) | [Home](Home_en)
 * [主窗口](主窗口) | [Main Window](Main-Window)
-* [任务栏窗口](任务栏窗口)
+* [任务栏窗口](任务栏窗口) | [Taskbar Window](Taskbar Window)
 * [右键菜单](右键菜单)
 * [选项设置](选项设置)
   * [主窗口设置](选项设置#主窗口设置)
