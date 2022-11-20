@@ -432,3 +432,14 @@ For example, when the type is MT_RCLICKED, if the program returns 0, the context
 
 [PluginSystemDate.cpp ](https://github.com/zhongyang219/TrafficMonitor/blob/master/PluginDemo/PluginSystemDate.cpp)
 
+## Debugging of plugins
+
+Now a plugin test tool is available and stored in the [TrafficMonitorPlugins](https://github.com/zhongyang219/TrafficMonitorPlugins) repository.
+
+When developing plugins, you just need to place your plugin project in the same solution as the PluginTester project, generate the plugin dll and `PluginTester.exe` in the same directory, then set PluginTester as the active project, and press F5 to debug.
+
+Please refer to the following link for instructions on how to use the plugin testing tool:
+
+[插件测试器 · zhongyang219/TrafficMonitorPlugins Wiki (github.com)](https://github.com/zhongyang219/TrafficMonitorPlugins/wiki/插件测试器)
+
+It is important to note that the plugin test tool loads the plugin the same way as the TrafficMonitor main application, but your plugins work in the plugin test tool does not mean they will work in TrafficMonitor. Be sure to use TrafficMonitor to further test your plugin after it is developed.
