@@ -1,3 +1,5 @@
+**[简体中文](主窗口) | English**
+
 ### TrafficMonitor main window description (desktop suspension window)
 
 When TrafficMonitor is started for the first time, it will display a suspension window as shown below on the desktop:

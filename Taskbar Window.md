@@ -1,3 +1,5 @@
+**[简体中文](任务栏窗口) | English**
+
 ### Taskbar window description
 
 TrafficMonitor can also be displayed in the taskbar. By default, the taskbar window is not displayed, if you want to display the monitor information in the taskbar, you can right click the main window, select "Show  Taskbar Window", then the taskbar window will be displayed on the right side of the taskbar.

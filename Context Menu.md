@@ -1,3 +1,5 @@
+**[简体中文](右键菜单) | English**
+
 There are tow context menu in TrafficMonitor, main window context menu and taskbar window context menu.
 
 Right click the notification area icon will bring up a context menu, but it is exactly the same as the main window context menu.
