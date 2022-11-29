@@ -1,6 +1,6 @@
 **[简体中文](皮肤制作教程) | English**
 
-Since version 1.80, TrafficMonitor has added the support of skins in xml format. The skins in ini format in previous versions in still compatible.
+Since version 1.80, TrafficMonitor has added the support of skins in xml format. The skins in ini format in previous versions is still compatible.
 
 This article focuses on xml skin making. If you want to see how to make the skins of old version, please refer to [旧版本的皮肤制作教程](旧版本的皮肤制作教程).
 
@@ -10,13 +10,13 @@ The skin files of TrafficMonitor is placed in the `skins` directory in the progr
 
 To create a new skin, you need to create a folder named as the skin mane. Then put two background image files `background.bmp` and `background_l.bmp` in the folder.
 
-Create a configuration file named as `skin.xml`, which is encoded as UTF8. Configurating the displayed items for skin by editing this configuration file.
+Create a configuration file named as `skin.xml`, which is encoded as UTF8. You can config the displayed items for skin by editing this configuration file.
 
 Please refer to the next section for the description of `skin.xml`.
 
 ## Skin configuration file in xml format
 
-A typical skin configuration file in xml format is as follows:
+A typical skin configuration file in xml format is as following:
 
 ```xml
 <root>
@@ -67,7 +67,7 @@ A typical skin configuration file in xml format is as follows:
 </root>
 ```
 
-There `skin`, `plugin_map`, `layout` and `preview` nodes under the root node of the xml.
+There are `skin`, `plugin_map`, `layout` and `preview` nodes under the root node of the xml file.
 
 ### skin node
 
@@ -128,7 +128,7 @@ The `plugin_map` node is used to configure the mapping between the plugin item a
 
 The node name is any specified plugin name, such as the `time` above. The value of the node is the plugin item ID, such as the `ra1YX2g1` above.
 
-The plugin item ID can be find as follow:
+The plugin item ID can be find as following:
 
 Open the context menu of TrafficMonitor, select "Other Functions" - "Plug-in Manage" (or select "Options" - "General Settings" - "Plugin-in Manage") to open the "Plugin Mange" dialog, select the plugin and click the "Details" button, the plugin item ID can be shown in the "Plugin details" dialog. As shown in the picture bellow.
 

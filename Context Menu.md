@@ -14,7 +14,7 @@ The explanation of each menu item is as following:
 
 * Select network connections
 
-  There are several submenus under this menu item. You can select the network connection you want to monitored. You can also select "Auto select" or "Select all". For the detail explanation of selection network connections, please refer to "[选择监控的网络连接](选择监控的网络连接)" section.
+  There are several submenus under this menu item. You can select the network connection you want to monitored. You can also select "Auto select" or "Select all". For the detail explanation of selection network connections, please refer to [Select the Monitoring Network Connections](Select-the-Monitoring-Network-Connections) section.
 
 * Connection details
 
@@ -52,13 +52,13 @@ The explanation of each menu item is as following:
 
   When this item is checked, the CPU and memory usage can be shown in the main window.
 
-  Note: the information displayed after this item is check is related to the skin you are using. Each TrafficMonitor skin has two layouts. Checking this item actually switches between two layouts. Please refer to [更换皮肤功能](更换皮肤功能) section for details.
+  Note: the information displayed after this item is check is related to the skin you are using. Each TrafficMonitor skin has two layouts. Checking this item actually switches between two layouts. Please refer to [Change Skin Function](Change-Skin-Function) section for details.
   
 * Show Taskbar Window
 
   When this item is check, the taskbar window of TrafficMonitor will be displayed on the taskbar.
 
-  Please refer to [任务栏窗口](任务栏窗口) section for details on taskbar window.
+  Please refer to [Taskbar Window](Taskbar-Window) section for details on taskbar window.
 
 * Show Main Window
 
@@ -74,7 +74,7 @@ The explanation of each menu item is as following:
 
     The "Change skin" dialog box will be bring up by selecting this command.
 
-    Please refer to [更换皮肤功能](更换皮肤功能) section for details on changing skins.
+    Please refer to [Change Skin Function](Change-Skin-Function) section for details on changing skins.
 
   * Change notify icon
 
@@ -103,7 +103,7 @@ The explanation of each menu item is as following:
 
   The "Option Settings" dialog box will be bring up by selecting this command. You can change the settings in TrafficMonitor.
 
-  Please refer to [选项设置](选项设置) section for details on the meaning of the options.
+  Please refer to [Option Settings](Option-Settings) section for details on the meaning of the options.
 
   Note: if you right click the plugin item area, selecting this command will bring up the option dialog for the corresponding plugin, not TrafficMonitor.
 

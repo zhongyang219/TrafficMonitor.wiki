@@ -1,6 +1,6 @@
 **[简体中文](更换皮肤功能) | English**
 
-Select "More Functions" - "Change Skins" in the main window context menu will open the Change Skin dialog.
+Select "More Functions" - "Change Skins" in the main window context menu will open the "Change Skin" dialog.
 
 <img src="./images/skin.gif" style="zoom:80%;" />
 
@@ -8,7 +8,7 @@ You can select a skin you like for main window here.
 
 The skin files are saved in the "skins" directory in the program directory. Each skins are placed in the separated folders.
 
-You can [click here](皮肤制作教程) to view the skin making tutorial.
+You can [click here](Skin-Making-up-Tutorial) to view the skin making tutorial.
 
 Each skin has tow set of layouts, so there are two previews in the "Preview" of "Change skin" dialog for each skins. As shown in the picture above. When select "Show More Info" in the main window context menu, you can switch between these two layouts.
 

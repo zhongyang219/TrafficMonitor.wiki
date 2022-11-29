@@ -12,7 +12,7 @@ By default, only net speed is displayed in the taskbar window, if you want to di
 
 Like the main window, a mouse tool tip will be displayed when the mouse points to the taskbar window.
 
-The taskbar window supports many customization functions, such as changing fonts, specifying text colors for each item, changing background colors, background transparency, horizontal arrangement, right alignment of values, and so on. See the "[Option Settings](选项设置)" -- "Taskbar Window Settings" section for details.
+The taskbar window supports many customization functions, such as changing fonts, specifying text colors for each item, changing background colors, background transparency, horizontal arrangement, right alignment of values, and so on. See the [Option Settings - Taskbar Window Settings](Option-Settings#Taskbar-Window-Settings) section for details.
 
 A context menu will be displayed when right-click the taskbar window, as shown in the picture above, most of the functions in the context menu is the same as which in the main window context menu.  Please refer to the "[Context Menu](Context-Menu)" section for details.
 
