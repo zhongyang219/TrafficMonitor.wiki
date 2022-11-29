@@ -10,18 +10,12 @@ Contents
   * [Display Text](#Display-Text)
   * [Unit Settings](#Unit-Settings)
   * [Other options of the main window](#Other-options-of-the-main-window)
-  
 * [Taskbar Window Settings](#Taskbar-Window-Settings)
   * [Color and Font](#Color-and-Font-1)
-  
-    **[Descriptions on the background color and background transparent](#Descriptions-on-the-background-color-and-background-transparent)**
-  
+    * **[Descriptions on the background color and background transparent](#Descriptions-on-the-background-color-and-background-transparent)**
   * [Display settings](#Display-settings)
-  
   * [Unit Settings](#Unit-Settings-1)
-  
   * [Other operations of the taskbar window](#Taskbar-window)
-  
 * [General Settings](#General-Settings)
   * [Application Settings](#Application-Settings)
   * [Configuration and data files](#Configuration-and-data-files)
